@@ -10,7 +10,7 @@ test ('Parabank login',async ({ page }) =>
     await page.locator('//*[@id="customer.address.state"]').fill('Telangana');
     await page.locator('//*[@id="customer.address.zipCode"]').fill('761434');
     await page.locator(('//*[@id="customer.phoneNumber"]')).fill('8844556622');
-    
+    await page.locator('//*[@id="customer.ssn"]').fill('7878787');
 
 
 
