@@ -5,7 +5,9 @@ test ('Parabank login',async ({ page }) =>
     await page.getByRole('link',{name:"Register"}).click();
     await page.locator('//*[@id="customer.firstName"]').fill('Dilip');
     await page.locator('//input[@id="customer.lastName"]').fill('Sahukar');
-    
+    await page.locator('//*[@id="customer.address.street"]').fill('phase 28 street no 286 visakhapatnam sheela nagar 500037');
+    await page.locator('//*[@id="customer.address.city"]').fill('Visakhapatnam');
+
 
 
 
