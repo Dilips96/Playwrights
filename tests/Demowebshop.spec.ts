@@ -1,0 +1,14 @@
+import test from "@playwright/test";
+test ('Parabank login',async ({ page }) =>
+{
+    await page.goto("https://parabank.parasoft.com/parabank/index.htm");
+    await page.getByRole('link',{name:"Register"}).click();
+    await page.locator('//*[@id="customer.firstName"]').fill('Dilip');
+    await page.locator('//input[@id="customer.lastName"]').fill('Sahukar');
+    
+
+
+
+
+
+});
